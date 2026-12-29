@@ -65,7 +65,7 @@
       <li><strong>位置事件</strong>：仅使用苹果 Core Location 提供的 <code>CLVisit</code>（到达/离开）、显著位置变化（SLC）与硬件围栏事件；<strong>从不调用</strong> <code>startUpdatingLocation()</code> 进行持续 GPS 追踪。</li>
       <li><strong>运动状态</strong>：通过苹果 Core Motion 判断步行、骑行、跑步、驾车或静止状态；<strong>不采集、不记录步数</strong>。</li>
       <li><strong>用户自定义内容</strong>：地点名称、分类、行程/停留备注、城市封面图等均保存在本机（登录 iCloud 后经你的私人容器自动同步）。</li>
-      <li><strong>调试日志</strong>：系统事件诊断入口仅存在于开发调试版（<code>#if DEBUG</code>），正式上架版不包含该入口，也绝不上传。</li>
+      <li><strong>调试日志</strong>：系统事件诊断入口仅存在于开发调试版（<code>#if DEBUG</code>），正式上架版不包含该入口，也不会上传。</li>
     </ul>
 
     <h2>2. 数据收集与共享</h2>
