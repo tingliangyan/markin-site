@@ -49,7 +49,6 @@
     ul { padding-left: 20px; }
     hr { border: none; border-top: 1px solid var(--border); margin: 30px 0; }
     .back { display: inline-block; margin-bottom: 16px; font-size: 14px; }
-    code { font-size: 13px; background: rgba(127,127,127,0.12); padding: 1px 5px; border-radius: 5px; }
   </style>
 </head>
 <body>
@@ -58,37 +57,29 @@
     <h1>痕记 MarkIn 隐私政策</h1>
     <p class="meta">生效日期：2026 年 12 月 29 日 · 联系邮箱：<a href="mailto:next_iosapp_feedback@hotmail.com">next_iosapp_feedback@hotmail.com</a></p>
 
-    <p><strong>痕记（MarkIn）没有开发者服务器、没有广告、没有第三方统计 SDK。</strong>你的所有位置与运动数据仅存储在你的本机设备中，以及你自己的 Apple iCloud 私人数据库中。</p>
+    <p><strong>痕记（MarkIn）没有开发者服务器、没有广告、没有第三方统计。</strong>你的所有位置与出行记录仅存储在你的本机设备中，以及你自己的 Apple iCloud 私人空间中。</p>
 
-    <h2>1. 我们处理的数据（仅在本地与你的个人 iCloud）</h2>
+    <h2>1. 我们处理的信息</h2>
     <ul>
-      <li><strong>位置事件</strong>：仅使用苹果 Core Location 提供的 <code>CLVisit</code>（到达/离开）、显著位置变化（SLC）与硬件围栏事件；<strong>从不调用</strong> <code>startUpdatingLocation()</code> 进行持续 GPS 追踪。</li>
-      <li><strong>运动状态</strong>：通过苹果 Core Motion 判断步行、骑行、跑步、驾车或静止状态；<strong>不采集、不记录步数</strong>。</li>
-      <li><strong>用户自定义内容</strong>：地点名称、分类、行程/停留备注、城市封面图等均保存在本机（登录 iCloud 后经你的私人容器自动同步）。</li>
-      <li><strong>调试日志</strong>：系统事件诊断入口仅存在于开发调试版（<code>#if DEBUG</code>），正式上架版不包含该入口，也不会上传。</li>
+      <li><strong>停留与位置</strong>：用于自动生成每日时间轴与常用地点统计，不开启持续精确 GPS 追踪。</li>
+      <li><strong>出行方式</strong>：仅用于区分步行、骑行、跑步、驾车或静止状态，不记录、不统计步数。</li>
+      <li><strong>个人内容</strong>：地点名称、分类、备注、城市封面图等均保存在本机（开启同步后存于你的个人 iCloud 私人空间）。</li>
     </ul>
 
     <h2>2. 数据收集与共享</h2>
     <ul>
-      <li>本应用<strong>不自建任何后台服务器</strong>，不向开发者发送任何位置、行为或设备信息。</li>
-      <li>本应用<strong>不含广告、不含跟踪器</strong>，不会向任何第三方出售或共享数据。</li>
-      <li>地图显示、地点搜索与地理反查由你的设备直接调用 <strong>Apple MapKit</strong> 完成，遵循苹果隐私政策。</li>
+      <li>本应用不自建任何后台服务器，不向开发者发送任何位置、行为或设备信息。</li>
+      <li>本应用不含广告、不含跟踪器，不会向任何第三方出售或共享数据。</li>
+      <li>地图显示与地点搜索由你的设备直接通过 Apple 地图服务完成。</li>
     </ul>
 
-    <h2>3. 存储、同步与保留</h2>
-    <ul>
-      <li>所有记录默认保存在本机 SwiftData 数据库，并可在解锁 MarkIn Pro 后经你本人的 <strong>iCloud 私人数据库（<code>iCloud.com.tingliangyan.markin</code>）</strong> 在你的设备间自动同步。</li>
-      <li>锁屏与桌面小组件通过本机 App Group 读取当前状态摘要。</li>
-      <li>数据保留至你主动导出或删除为止。</li>
-    </ul>
+    <h2>3. 存储、同步与删除</h2>
+    <p>所有记录默认保存在本机，并可在解锁 MarkIn Pro 后通过你本人的 iCloud 私人空间在多台 Apple 设备间自动同步。你可以随时在「设置 → 导入与导出」中备份数据，在 iOS「设置 → 痕记」中管理权限，或在「iOS 设置 → 你的名字 → iCloud」中清理云端数据。</p>
 
-    <h2>4. 导出、权限与删除</h2>
-    <p>你可以随时在「设置 → 导入与导出」中导出完整 JSON 备份或 GPX 轨迹；也可在 iOS「设置 → 痕记」中管理定位与运动权限，或在「iOS 设置 → 你的名字 → iCloud」中清理云端数据。</p>
+    <h2>4. 应用内购买</h2>
+    <p>内购、订阅与恢复购买完全由 Apple App Store 处理，开发者不会获取或保存你的付款信息。</p>
 
-    <h2>5. 应用内购买</h2>
-    <p>内购、订阅与恢复购买完全由 Apple App Store / StoreKit 处理，开发者不会获取或保存你的付款信息。</p>
-
-    <h2>6. 联系我们</h2>
+    <h2>5. 联系我们</h2>
     <p>如有任何隐私相关问题，请发邮件至：<a href="mailto:next_iosapp_feedback@hotmail.com">next_iosapp_feedback@hotmail.com</a>。</p>
 
     <hr>
@@ -96,27 +87,26 @@
     <h1>MarkIn Privacy Policy</h1>
     <p class="meta">Effective Date: December 29, 2026 · Contact: <a href="mailto:next_iosapp_feedback@hotmail.com">next_iosapp_feedback@hotmail.com</a></p>
 
-    <p><strong>MarkIn operates zero developer servers, zero ads, and zero tracking SDKs.</strong> All location and motion records stay on your iPhone and, when enabled, your own private Apple iCloud database.</p>
+    <p><strong>MarkIn operates no developer servers, no ads, and no tracking.</strong> Your places and trip records stay on your iPhone and, when enabled, your own private Apple iCloud storage.</p>
 
-    <h2>1. Data We Process (On-Device &amp; Your Private iCloud)</h2>
+    <h2>1. Information Processed</h2>
     <ul>
-      <li><strong>Location Events</strong>: Significant location changes, <code>CLVisit</code> arrival/departure events, and hardware geofences from Apple Core Location. MarkIn <strong>never</strong> calls <code>startUpdatingLocation()</code> for continuous GPS tracking.</li>
-      <li><strong>Motion Classification</strong>: Coarse activity types (walking, cycling, running, automotive, stationary) via Apple Core Motion. MarkIn does <strong>not</strong> count or store steps.</li>
-      <li><strong>User-Entered Content</strong>: Custom place names, categories, notes, and optional city cover photos stored locally and synced via your private iCloud container when enabled.</li>
-      <li><strong>Diagnostics</strong>: Troubleshooting logs exist in <code>#if DEBUG</code> builds only and are never uploaded.</li>
+      <li><strong>Places &amp; Visits</strong>: Used to build your daily timeline automatically, without continuous GPS tracking.</li>
+      <li><strong>Activity Type</strong>: Used only to distinguish walking, cycling, running, driving, and stationary periods. Step counts are not recorded.</li>
+      <li><strong>User Content</strong>: Custom place names, categories, notes, and city cover photos stay on your device (and your personal iCloud when sync is enabled).</li>
     </ul>
 
     <h2>2. Data Collection &amp; Sharing</h2>
     <ul>
-      <li>We do not operate any backend server, collect analytics/advertising IDs, or sell or share your data with any third party.</li>
-      <li>Map display, search, and reverse geocoding go directly from your device to <strong>Apple MapKit</strong> under Apple’s privacy terms.</li>
+      <li>We do not operate backend servers, collect analytics or advertising identifiers, or sell or share your data with any third party.</li>
+      <li>Map display and place search are handled directly between your device and Apple Maps.</li>
     </ul>
 
     <h2>3. Storage, Sync &amp; Deletion</h2>
-    <p>Records are stored locally in SwiftData and optionally synced via your private CloudKit database (<code>iCloud.com.tingliangyan.markin</code>). Home Screen and Lock Screen widgets read a minimal summary via the on-device App Group container. You can export JSON/GPX backups in <strong>Settings → Import &amp; Export</strong>, revoke permissions in <strong>iOS Settings → MarkIn</strong>, or remove iCloud storage under <strong>iOS Settings → [Your Name] → iCloud</strong>.</p>
+    <p>Records stay on-device by default and can optionally sync across your Apple devices via your personal iCloud storage with MarkIn Pro. You can export backups in <strong>Settings → Import &amp; Export</strong>, manage permissions in <strong>iOS Settings → MarkIn</strong>, or remove iCloud data under <strong>iOS Settings → [Your Name] → iCloud</strong>.</p>
 
     <h2>4. In-App Purchases &amp; Contact</h2>
-    <p>Purchases and restorations are processed exclusively by Apple StoreKit / App Store. Questions: <a href="mailto:next_iosapp_feedback@hotmail.com">next_iosapp_feedback@hotmail.com</a>.</p>
+    <p>Purchases and restorations are processed exclusively by the Apple App Store. Questions: <a href="mailto:next_iosapp_feedback@hotmail.com">next_iosapp_feedback@hotmail.com</a>.</p>
   </main>
 </body>
 </html>

@@ -57,19 +57,19 @@
     <p class="meta">联系与反馈：<a href="mailto:next_iosapp_feedback@hotmail.com">next_iosapp_feedback@hotmail.com</a></p>
 
     <h2>为什么需要「始终允许」定位？</h2>
-    <p>痕记依托苹果系统级 <code>CLVisit</code> 与显著位置变化机制，只有在息屏和后台状态下才能自动记下你的到达与离开。不开启持续 GPS 定位，保持极低的后台耗电。</p>
+    <p>痕记只有在后台状态下才能自动记下你的到达与离开。采用低功耗自动记录设计，不开启持续 GPS 定位。</p>
 
     <h2>为什么需要「运动与健身」权限？</h2>
-    <p>仅用于判断步行、骑行、跑步或驾车，不记录、不统计步数。</p>
+    <p>仅用于区分步行、骑行、跑步或驾车，不记录、不统计步数。</p>
 
     <h2>为什么刚到或离开后，锁屏/小组件没有立刻变化？</h2>
-    <p><code>CLVisit</code> 与 WidgetKit 均由 iOS 按省电策略调度，后台刷新可能延迟数分钟。收到官方回调后会自动校准并去掉「约」；点开 App 即可查看最新记录。</p>
+    <p>为兼顾省电，系统会按节奏自动刷新后台状态和小组件，可能延迟数分钟。精确时间确认后会自动校准；点开 App 即可查看最新记录。</p>
 
     <h2>如何备份或导入历史记录？</h2>
-    <p>前往「设置 → 导入与导出」可导出完整 JSON 备份或 GPX 轨迹；也可免费导入 Google 时间线（<code>Timeline.json</code> / <code>location-history.json</code>）与 GPX 文件。</p>
+    <p>前往「设置 → 导入与导出」可免费导入 Google 地图导出的历史时间线或常见轨迹文件；升级 Pro 后可导出完整备份。</p>
 
-    <h2>iCloud 同步失败会丢数据吗？</h2>
-    <p>不会。所有记录首先安全保存在本机；确认网络与 iCloud 登录状态后，在「设置」中点击「重试 iCloud 同步」即可恢复。</p>
+    <h2>iCloud 同步暂不可用会丢数据吗？</h2>
+    <p>不会。所有记录首先安全保存在本机；确认网络与 iCloud 登录状态后，稍后会自动重试。</p>
 
     <hr>
 
@@ -77,19 +77,19 @@
     <p class="meta">Contact: <a href="mailto:next_iosapp_feedback@hotmail.com">next_iosapp_feedback@hotmail.com</a></p>
 
     <h2>Why does MarkIn ask for “Always” Location?</h2>
-    <p>MarkIn relies on Apple’s low-power <code>CLVisit</code> and Significant Location Changes APIs, which only fire in the background. MarkIn does not use continuous GPS, keeping background battery usage minimal.</p>
+    <p>Background access lets MarkIn log arrivals and departures automatically while keeping a low-power design without continuous GPS.</p>
 
     <h2>Why does MarkIn ask for Motion &amp; Fitness?</h2>
-    <p>Only to distinguish walking, cycling, running, and driving between stays. MarkIn does not count or record steps.</p>
+    <p>Only to distinguish walking, cycling, running, and driving between stays. Step counts are not recorded.</p>
 
     <h2>Why can Lock Screen or Home Screen widgets lag by a few minutes?</h2>
-    <p>Both <code>CLVisit</code> and WidgetKit run on iOS power-saving schedules. Official callbacks automatically calibrate estimated timestamps (removing <code>~</code>). Open MarkIn anytime for the latest timeline.</p>
+    <p>To save battery, iOS refreshes background states and widgets periodically. Estimated timestamps automatically refine once confirmed. Open MarkIn anytime for the latest timeline.</p>
 
     <h2>How do I import or back up my history?</h2>
-    <p>Open <strong>Settings → Import &amp; Export</strong> to import Google Timeline JSON / GPX files for free, or export full JSON/GPX backups with MarkIn Pro.</p>
+    <p>Open <strong>Settings → Import &amp; Export</strong> to import Google Timeline exports or common track files for free, or export full backups with MarkIn Pro.</p>
 
-    <h2>Will I lose data if iCloud sync fails?</h2>
-    <p>No. Everything stays safely on your device. Check your network and Apple Account sign-in, then tap <strong>Retry iCloud Sync</strong> in Settings.</p>
+    <h2>Will I lose data if iCloud sync is unavailable?</h2>
+    <p>No. Everything stays safely on your device. Once your network and Apple Account are ready, syncing resumes automatically.</p>
   </main>
 </body>
 </html>
