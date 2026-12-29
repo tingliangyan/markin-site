@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>技术支持 Support — 痕记 MarkIn</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f5f7fb;
+      --card: #ffffff;
+      --text: #111827;
+      --muted: #6b7280;
+      --accent: #007aff;
+      --border: rgba(17, 24, 39, 0.08);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b0e14;
+        --card: #151a24;
+        --text: #f3f4f6;
+        --muted: #9ca3af;
+        --accent: #3b9cff;
+        --border: rgba(255, 255, 255, 0.1);
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Hiragino Sans GB", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      padding: 32px 20px;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 36px 28px;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    h1 { font-size: 26px; margin: 0 0 6px; }
+    h2 { font-size: 17px; margin: 22px 0 6px; }
+    .meta { color: var(--muted); font-size: 14px; margin-bottom: 24px; }
+    p { font-size: 15px; margin: 0 0 12px; }
+    hr { border: none; border-top: 1px solid var(--border); margin: 30px 0; }
+    .back { display: inline-block; margin-bottom: 16px; font-size: 14px; }
+  </style>
+</head>
+<body>
+  <main>
+    <a class="back" href="./index.html">← 返回首页 / Back to Home</a>
+    <h1>痕记 MarkIn 技术支持与常见问答</h1>
+    <p class="meta">联系与反馈：<a href="mailto:next_iosapp_feedback@hotmail.com">next_iosapp_feedback@hotmail.com</a></p>
+
+    <h2>为什么需要「始终允许」定位？</h2>
+    <p>痕记依托苹果系统级 <code>CLVisit</code> 与显著位置变化机制，只有在息屏和后台状态下才能自动记下你的到达与离开。从不调用持续 GPS，正常使用日均耗电低于 1%。</p>
+
+    <h2>为什么需要「运动与健身」权限？</h2>
+    <p>仅用于判断步行、骑行、跑步或驾车，不记录、不统计步数。</p>
+
+    <h2>为什么刚到或离开后，锁屏/小组件没有立刻变化？</h2>
+    <p><code>CLVisit</code> 与 WidgetKit 均由 iOS 按省电策略调度，后台刷新可能延迟数分钟。收到官方回调后会自动校准并去掉「约」；点开 App 即可查看最新记录。</p>
+
+    <h2>如何备份或导入历史记录？</h2>
+    <p>前往「设置 → 导入与导出」可导出完整 JSON 备份或 GPX 轨迹；也可免费导入 Google 时间线（<code>Timeline.json</code> / <code>location-history.json</code>）与 GPX 文件。</p>
+
+    <h2>iCloud 同步失败会丢数据吗？</h2>
+    <p>不会。所有记录首先安全保存在本机；确认网络与 iCloud 登录状态后，在「设置」中点击「重试 iCloud 同步」即可恢复。</p>
+
+    <hr>
+
+    <h1>MarkIn Support &amp; FAQ</h1>
+    <p class="meta">Contact: <a href="mailto:next_iosapp_feedback@hotmail.com">next_iosapp_feedback@hotmail.com</a></p>
+
+    <h2>Why does MarkIn ask for “Always” Location?</h2>
+    <p>MarkIn relies on Apple’s low-power <code>CLVisit</code> and Significant Location Changes APIs, which only fire in the background. MarkIn never calls continuous GPS, keeping typical daily battery usage under 1%.</p>
+
+    <h2>Why does MarkIn ask for Motion &amp; Fitness?</h2>
+    <p>Only to distinguish walking, cycling, running, and driving between stays. MarkIn does not count or record steps.</p>
+
+    <h2>Why can Lock Screen or Home Screen widgets lag by a few minutes?</h2>
+    <p>Both <code>CLVisit</code> and WidgetKit run on iOS power-saving schedules. Official callbacks automatically calibrate estimated timestamps (removing <code>~</code>). Open MarkIn anytime for the latest timeline.</p>
+
+    <h2>How do I import or back up my history?</h2>
+    <p>Open <strong>Settings → Import &amp; Export</strong> to import Google Timeline JSON / GPX files for free, or export full JSON/GPX backups with MarkIn Pro.</p>
+
+    <h2>Will I lose data if iCloud sync fails?</h2>
+    <p>No. Everything stays safely on your device. Check your network and Apple Account sign-in, then tap <strong>Retry iCloud Sync</strong> in Settings.</p>
+  </main>
+</body>
+</html>
